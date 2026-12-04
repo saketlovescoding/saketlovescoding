@@ -82,17 +82,17 @@
 
 | All Time | Last Year | Top Languages (last year) |
 |----------|-----------|---------------------------|
-| 📦 **22** public repos | 🔥 **361** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2087%25) |
-| 🔥 **696** commits | 📝 **3** issues | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%204%25) |
-| 📋 **6** issues | 🔀 **5** PRs | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%204%25) |
-| 🔀 **10** PRs | ![+35,037](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B35%2C037) lines added | ![Java](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23b07219&message=Java%203%25) |
-| ⭐ **1** stars | ![-4,423](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-4%2C423) lines removed | ![CSS](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23663399&message=CSS%201%25) |
+| 📦 **22** public repos | 🔥 **362** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2087%25) |
+| 🔥 **366** commits | 📝 **3** issues | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%204%25) |
+| 📋 **3** issues | 🔀 **5** PRs | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%204%25) |
+| 🔀 **5** PRs | ![+35,042](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B35%2C042) lines added | ![Java](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23b07219&message=Java%203%25) |
+| ⭐ **1** stars | ![-4,428](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-4%2C428) lines removed | ![CSS](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23663399&message=CSS%201%25) |
 
 <br/>
 
 ## 🚀 &nbsp;Most Active Projects (Last Year)
 
-- [saketlovescoding](https://github.com/saketlovescoding/saketlovescoding) - 285 commits, ![+2,872](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B2%2C872) / ![-1,744](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-1%2C744)
+- [saketlovescoding](https://github.com/saketlovescoding/saketlovescoding) - 286 commits, ![+2,877](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B2%2C877) / ![-1,749](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-1%2C749)
 - [saketlovescoding.github.io](https://github.com/saketlovescoding/saketlovescoding.github.io) - 18 commits, ![+3,259](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B3%2C259) / ![-1,801](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-1%2C801)
 - [react](https://github.com/saketlovescoding/react) - 16 commits, ![+8,217](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B8%2C217) / ![-618](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-618)
 - [data-structures-and-algorithms](https://github.com/saketlovescoding/data-structures-and-algorithms) - 14 commits, ![+1,079](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B1%2C079) / ![-35](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-35)
