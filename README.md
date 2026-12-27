@@ -82,18 +82,18 @@
 
 | All Time | Last Year | Top Languages (last year) |
 |----------|-----------|---------------------------|
-| 📦 **22** public repos | 🔥 **384** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2088%25) |
-| 🔥 **749** commits | 📝 **3** issues | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%204%25) |
+| 📦 **22** public repos | 🔥 **385** commits | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%2088%25) |
+| 🔥 **750** commits | 📝 **3** issues | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%204%25) |
 | 📋 **6** issues | 🔀 **5** PRs | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%204%25) |
-| 🔀 **10** PRs | ![+35,156](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B35%2C156) lines added | ![Java](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23b07219&message=Java%203%25) |
-| ⭐ **1** stars | ![-4,542](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-4%2C542) lines removed | ![CSS](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23663399&message=CSS%201%25) |
+| 🔀 **10** PRs | ![+35,123](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B35%2C123) lines added | ![Java](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23b07219&message=Java%203%25) |
+| ⭐ **1** stars | ![-4,547](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-4%2C547) lines removed | ![CSS](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23663399&message=CSS%201%25) |
 
 <br/>
 
 ## 🚀 &nbsp;Most Active Projects (Last Year)
 
-- [saketlovescoding](https://github.com/saketlovescoding/saketlovescoding) - 308 commits, ![+2,991](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B2%2C991) / ![-1,863](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-1%2C863)
-- [saketlovescoding.github.io](https://github.com/saketlovescoding/saketlovescoding.github.io) - 18 commits, ![+3,259](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B3%2C259) / ![-1,801](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-1%2C801)
+- [saketlovescoding](https://github.com/saketlovescoding/saketlovescoding) - 309 commits, ![+2,996](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B2%2C996) / ![-1,868](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-1%2C868)
+- [saketlovescoding.github.io](https://github.com/saketlovescoding/saketlovescoding.github.io) - 17 commits, ![+3,221](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B3%2C221) / ![-1,801](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-1%2C801)
 - [react](https://github.com/saketlovescoding/react) - 16 commits, ![+8,217](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B8%2C217) / ![-618](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-618)
 - [data-structures-and-algorithms](https://github.com/saketlovescoding/data-structures-and-algorithms) - 14 commits, ![+1,079](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B1%2C079) / ![-35](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-35)
 - [agent-usage-dashboard](https://github.com/saketlovescoding/agent-usage-dashboard) - 9 commits, ![+5,319](https://img.shields.io/static/v1?style=flat-square&label=&color=3fb950&message=%2B5%2C319) / ![-171](https://img.shields.io/static/v1?style=flat-square&label=&color=f85149&message=-171)
